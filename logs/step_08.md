@@ -1,0 +1,11 @@
+# Step 08: Konsolidasi Notebook Final & Submission (C1 LightGBM + q*=0.10)
+- Backup notebook lama (S04 LB 0.64495) disimpan di `outputs/backup_DatSci_NPC Masih Mikir_Notebook_S04_0.64495.ipynb`.
+- Notebook `DatSci_NPC Masih Mikir_Notebook.ipynb` diperbarui (15 sel kode bersih, tanpa path pribadi/rahasia, tanpa ketergantungan ke `src/`).
+- Model Final Terpilih (berdasarkan Kriteria Keputusan Preregistrasi `logs/step_06_07_prereg.md`):
+  - `C1 (LightGBM)`: `n_estimators=300, learning_rate=0.05, num_leaves=15, subsample=0.8, subsample_freq=1, colsample_bytree=0.5, class_weight="balanced", random_state=42`.
+  - Macro-F1 Pooled OOF = **0.8766** (F1 Bondol=0.9588, Cendrawasih=0.7308, Kutilang=0.9402; Worst SG Acc=0.3750).
+  - Kalibrasi Unknown LOSO Retrained memilih **q* = 0.10** (Mean Sim-F1 = **0.7154**, tau OOF = **0.9946**).
+- Validasi `submission.csv` dan `outputs/submission.csv`:
+  - 814 baris, `file_id` unik dan urutannya identik dengan `sample_submission.csv`, 0 NaN.
+  - Distribusi prediksi Test: `Unknown: 297`, `Bondol Jawa: 235`, `Kutilang: 206`, `Cendrawasih: 76`.
+  - Uji 2x run berurutan menghasilkan prediksi dan SHA256 identik: `b6150aa192a8b49aad5686fac5eb0d19d1d2f1621e3dc196a0f59153e0814bff`.

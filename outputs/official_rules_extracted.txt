@@ -1,0 +1,432 @@
+================ NPC Guidebook - Data Science REVISED.pdf (16 pages) ================
+
+--- Page 1 ---
+GUIDEBOOK
+SCHEMATICS
+GUIDEBOOK
+SCHEMATICS
+NPC 2026
+Data Science Competition
+RECODE THE FUTURE
+
+--- Page 2 ---
+DAFT AR ISI
+Deskripsi Umum ...................................................... 2
+Timeline ..................................................................... 3
+Biaya Pendaftaran ................................................. 4
+Hadiah dan Penghargaan .................................. 4
+Syarat dan Ketentuan ......................................... 5
+T eknis Acara ............................................................. 7
+Ketentuan Diskualifikasi ................................... 13
+Contact Person ...................................................... 15
+1
+
+--- Page 3 ---
+Deskripsi umum
+Schematics NPC Data Science merupakan salah satu cabang 
+kompetisi dalam rangkaian acara Schematics yang diselenggarakan 
+oleh divisi NPC, Institut T eknologi Sepuluh Nopember (ITS) Surabaya. 
+Kompetisi ini dirancang untuk menguji kemampuan peserta dalam 
+menganalisis data, membangun model prediktif, dan 
+mengkomunikasikan temuan secara ilmiah.
+
+Schematics NPC Data Science terbuka bagi seluruh mahasiswa aktif 
+D3, D4, dan S1 dari perguruan tinggi di seluruh Indonesia. Peserta 
+akan diberikan dataset oleh panitia dan ditantang untuk 
+menghasilkan model dengan performa terbaik melalui pendekatan 
+data science yang dapat dipertanggung jawabkan secara 
+metodologis.
+
+Kompetisi ini terdiri dari dua babak: babak penyisihan yang 
+dilaksanakan secara daring melalui platform Kaggle, dan babak final 
+yang dilaksanakan secara luring di kampus ITS Sukolilo, Surabaya.
+2
+
+--- Page 4 ---
+Timeline
+777
+Final & A warding
+666
+T echnical Meeting Final
+15 November
+22 November 2026
+555
+Pengumuman Finalis
+10 November
+444
+Evaluasi & Seleksi Finalis
+26 Oktober - 2 November 2026
+Penyisihan 33
+3
+T echnical meeting
+15 Oktober - 25 Oktober 2026
+222
+14 Oktober 2026
+Registrasi
+3 Juli - 21 September 2026
+111
+3
+
+--- Page 5 ---
+bia y a pendaftaranbia y a pendaftaran
+Early Bird		: Rp 90.000,- / tim
+Batch 1			: Rp 100.000,- / tim
+Batch 2			: Rp 120.000,- / tim
+Catatan: Pendaftaran dilakukan melalui 
+website resmi Schematics.
+Hadiah & penghargaanHadiah & penghargaan
+(Conditional)
+Juara 1
+Rp 3.250.000,-
+Juara 2
+Rp 2.000.000,-
+Juara 3
+Rp 1.500.000,-
+Seluruh finalis mendapatkan sertifikat finalis dan 
+seluruh peserta penyisihan mendapatkan e-sertifikat 
+keikutsertaan.
+4
+
+--- Page 6 ---
+SY ARA T DAN 
+KETENTUAN
+5
+
+--- Page 7 ---
+SY ARA T DAN 
+KETENTUAN
+Peserta merupakan mahasiswa aktif atau belum lulus dengan jenjang 
+pendidikan S1/D4/D3 dari perguruan tinggi di Indonesia, dibuktikan 
+dengan Kartu T anda Mahasiswa (KTM) yang masih berlaku.
+Peserta mendaftar sebagai tim yang beranggotakan minimal 1 (satu) 
+dan maksimal 3 (tiga) orang dari perguruan tinggi yang sama (boleh 
+berbeda jurusan dan angkatan).
+Peserta telah melakukan pendaftaran melalui situs web Schematics dan 
+telah melunasi biaya pendaftaran sesuai gelombang yang dipilih.
+Peserta hanya diperbolehkan terdaftar pada tepat 1 (satu) tim dalam 
+kompetisi ini.
+Komposisi tim tidak dapat diubah setelah pendaftaran terverifikasi oleh 
+panitia, dan peserta tidak dapat digantikan oleh orang lain selama 
+kompetisi berlangsung.
+Data yang dimasukkan pada saat pendaftaran harus asli dan dapat 
+dipertanggung jawabkan.
+Peserta yang lolos ke babak final diwajibkan hadir secara offline pada 
+seluruh rangkaian babak final, termasuk A warding Night.
+Pihak Schematics NPC berhak melakukan diskualifikasi terhadap peserta 
+yang terindikasi melakukan kecurangan dalam bentuk apapun.
+Panitia berhak untuk mempublikasikan karya peserta yang 
+diikutsertakan dalam kompetisi.
+Hak kekayaan intelektual atas karya peserta tetap menjadi milik 
+peserta.
+Keputusan panitia dan dewan juri bersifat final dan tidak dapat 
+diganggu gugat.
+Segala perubahan terkait syarat dan ketentuan dalam Guidebook akan 
+disampaikan melalui e-mail terdaftar peserta.
+6
+
+--- Page 8 ---
+TEKNIS ACARA
+7
+
+--- Page 9 ---
+TEKNIS ACARA
+T echnical Meeting
+T echnical Meeting I
+TM 1 dilaksanakan pada 14 Oktober 2026 secara daring dan wajib diikuti 
+oleh seluruh peserta terdaftar .
+Panitia akan menyampaikan penjelasan menyeluruh mengenai konsep 
+umum kompetisi, alur dan ketentuan teknis babak penyisihan, serta tata 
+cara akses platform Kaggle.
+T erdapat sesi tanya jawab bagi peserta.
+Peserta yang tidak mengikuti TM 1 tetap dapat mengikuti babak 
+penyisihan, namun seluruh konsekuensi akibat ketidakhadiran menjadi 
+tanggung jawab peserta sepenuhnya.
+T echnical Meeting II
+TM 2 dilaksanakan pada 4 November 2026 secara daring dan hanya 
+diperuntukkan bagi tim yang telah dinyatakan lolos sebagai finalis.
+Panitia akan menyampaikan briefing mekanisme babak final, penjelasan 
+final challenge, serta konfirmasi kehadiran dan informasi logistik.
+Kehadiran dalam TM 2 bersifat wajib bagi seluruh finalis.
+Babak Penyisihan
+Babak penyisihan dilaksanakan secara daring dan asinkron 
+menggunakan platform Kaggle Competition pada 15 - 25 Oktober 2026.
+Peserta akan diberikan dataset oleh panitia melalui platform Kaggle dan 
+ditantang untuk membangun model prediktif dengan performa terbaik.
+Leaderboard Kaggle akan aktif selama periode penyisihan sebagai 
+umpan balik performa model peserta.
+Setiap tim dapat melakukan submission prediksi pada platform Kaggle 
+sebanyak maksimal 5 (lima) kali per hari.
+Peserta wajib menggunakan dataset resmi yang disediakan panitia. 
+Penggunaan data tambahan dari luar tidak diperbolehkan.
+Notebook yang dikumpulkan wajib menggunakan seed/random state 
+untuk memastikan reprodusibilitas hasil. Apabila terdapat perbedaan 
+signifikan antara skor notebook dan skor Kaggle, tim dapat dikenakan 
+sanksi diskualifikasi.
+8
+
+--- Page 10 ---
+TEKNIS ACARA
+Peserta diperbolehkan menggunakan tools, library, dan framework 
+apapun. Penggunaan AI sebagai alat bantu diperbolehkan, namun seluruh 
+pendekatan dan hasil analisis harus dapat dijelaskan dan 
+dipertanggung jawabkan oleh peserta. Penggunaan AutoML penuh atau 
+solusi yang tidak dapat dijelaskan prosesnya akan dikenakan sanksi 
+diskualifikasi.
+Peserta diperbolehkan menggunakan model dari gated repository 
+Hugging F ace dengan syarat wajib melampirkan Hugging F ace access 
+token yang memiliki izin akses baca terhadap model yang digunakan dan 
+tetap valid selama seluruh proses penilaian. T oken tersebut digunakan 
+oleh panitia untuk melakukan verifikasi dan reproduksi hasil. Peserta wajib 
+memastikan token tidak dicabut, kedaluwarsa, atau kehilangan izin akses 
+sebelum proses penilaian selesai. Peserta yang tidak bersedia 
+melampirkan token tidak diperbolehkan menggunakan model dari gated 
+repository. 
+5 (lima) tim dengan nilai tertinggi akan lolos ke babak final.
+Berkas yang dikumpulkan:
+Notebook (.ipynb) dengan format penamaan: 
+DatSci_Nama Tim_Notebook.ipynb
+Laporan Analisis (.pdf) dengan format penamaan: 
+DatSci_Nama Tim_Laporan.pdf
+File prediksi (.csv) dengan format penamaan: submission.csv
+File pendukung opsional (model, dll.) dikompres dalam satu file .zip 
+dengan format penamaan: DatSci_Nama Tim_Pendukung.zip
+Seluruh berkas dikumpulkan melalui tautan pengumpulan yang akan 
+diinformasikan panitia pada saat T echnical Meeting I.
+Penilaian Babak Penyisihan
+Nilai Akhir = 0,35 × Skor Prediksi + 0,65 × Skor Laporan
+      Skor laporan dinilai berdasarkan aspek-aspek berikut:
+      1. Exploratory Data Analysis (EDA) — 15%
+         a. Kualitas dan relevansi eksplorasi serta visualisasi data terhadap 
+             permasalahan.
+         b. Ketepatan dalam menginterpretasikan karakteristik, pola, dan 
+             hubungan pada data.
+         c. Relevansi temuan eksplorasi terhadap keputusan pada tahapan 
+             berikutnya.
+9
+
+--- Page 11 ---
+TEKNIS ACARA
+Preprocessing dan Feature Engineering — 20%
+Ketepatan dan justifikasi tahapan preprocessing yang diterapkan.
+Kualitas representasi data, rekayasa fitur , pemilihan fitur , atau 
+augmentasi yang digunakan apabila relevan.
+Konsistensi penerapan pipeline serta pencegahan data leakage.
+Modeling — 25%
+Ketepatan dan justifikasi pemilihan model.
+Kualitas desain eksperimen, perbandingan pendekatan, dan 
+proses optimasi model.
+Nilai tambah atau kebaruan pendekatan yang relevan dan 
+didukung oleh hasil eksperimen.
+Kejelasan implementasi dan reprodusibilitas proses pemodelan.
+
+Evaluasi dan V alidasi — 30%
+Ketepatan pemilihan metrik evaluasi dan skema validasi.
+Kedalaman analisis performa dan kesalahan prediksi.
+Konsistensi, keandalan, dan ketahanan hasil yang diperoleh.
+Ketepatan kesimpulan serta pembahasan keterbatasan metode.
+
+Penulisan dan Struktur Laporan — 10%
+Kelengkapan dan keteraturan struktur laporan.
+Kejelasan, ketepatan, dan kesinambungan penyampaian analisis.
+Keterbacaan tabel, grafik, dan visualisasi.
+Konsistensi format, istilah, dan pencantuman sumber .
+
+Kelengkapan setiap bagian tidak secara otomatis menghasilkan nilai 
+penuh. Penilaian diberikan berdasarkan kualitas analisis, ketepatan 
+metode, kedalaman pembahasan, relevansi terhadap permasalahan, 
+dan kejelasan penyajian.
+10
+
+--- Page 12 ---
+TEKNIS ACARA
+Babak Final
+Babak final dilaksanakan secara luring di kampus ITS Sukolilo, Surabaya 
+pada 15 November 2026.
+Lima tim finalis akan menghadapi final challenge dengan dataset baru 
+yang diberikan langsung oleh panitia pada hari pelaksanaan.
+Peserta yang tidak hadir secara offline pada babak final akan dikenakan 
+sanksi diskualifikasi.
+Sesi Pengerjaan:
+Seluruh finalis mengerjakan final challenge secara on-site menggunakan 
+perangkat masing-masing.
+Dataset baru diberikan oleh panitia tepat saat sesi dimulai.
+Peserta diperbolehkan menggunakan tools dan library apapun selama 
+pengerjaan.
+Detail teknis jadwal akan diinformasikan pada T echnical Meeting II.
+Sesi Presentasi:
+Setiap tim mempresentasikan hasil analisis dan pendekatan yang 
+digunakan di hadapan dewan juri.
+Presentasi: 15 menit, dilanjutkan tanya jawab: 15 menit. T otal per tim: 30 
+menit.
+Presentasi dilakukan di hadapan juri dan tidak disaksikan oleh tim finalis 
+lain.
+Berkas yang Dikumpulkan Finalis:
+Notebook pengerjaan final (.ipynb): 
+Finalis_DatSci_Nama Tim_Notebook.ipynb
+Laporan singkat final (.pdf): Finalis_DatSci_Nama Tim_Laporan.pdf
+File prediksi (.csv): submission_final.csv
+File presentasi (format bebas): Finalis_DatSci_Nama Tim_Presentasi
+File pendukung opsional (.zip): Finalis_DatSci_Nama Tim_Pendukung.zip
+Penilaian Babak Final:
+Nilai babak penyisihan: 10%
+Skor prediksi final (Kaggle private leaderboard): 30%
+Ketepatan metode (pendekatan, validasi, evaluasi model): 30%
+Presentasi dan tanya jawab (kejelasan penyampaian, penguasaan materi, 
+argumentasi): 30%
+11
+
+--- Page 13 ---
+TEKNIS ACARA
+Ketentuan Laporan
+Laporan analisis yang dikumpulkan pada babak penyisihan wajib 
+memuat poin-poin berikut:
+Pendahuluan - pemahaman masalah dan pendekatan umum yang 
+digunakan
+Eksplorasi Data (EDA) - temuan awal, distribusi data, dan 
+visualisasi
+Preprocessing & Feature Engineering - langkah pembersihan data 
+dan rekayasa fitur
+Modeling - algoritma yang digunakan beserta justifikasi pemilihan
+Evaluasi & V alidasi - metrik evaluasi dan hasil cross-validation
+Kesimpulan - ringkasan temuan dan potensi pengembangan
+Ketentuan penulisan:
+Menggunakan Bahasa Indonesia yang baik dan benar; istilah 
+teknis dalam Bahasa Inggris diperbolehkan
+Panjang laporan maksimal 10 (sepuluh) halaman, tidak termasuk 
+lampiran
+F ormat penulisan bebas (tidak ada template wajib)
+Ukuran file laporan maksimal 10 MB
+12
+
+--- Page 14 ---
+KETENTUAN 
+DISKUALIFIKASI
+13
+
+--- Page 15 ---
+KETENTUAN 
+DISKUALIFIKASI
+Tim peserta dapat dikenakan sanksi diskualifikasi apabila:
+T erbukti melakukan plagiarisme secara signifikan atau keseluruhan 
+pada notebook maupun laporan.
+T erdapat perbedaan signifikan antara skor notebook yang dikumpulkan 
+dan skor Kaggle yang tidak dapat dijelaskan.
+Menggunakan data tambahan di luar dataset yang disediakan panitia.
+Menggunakan AutoML penuh atau solusi yang tidak dapat dijelaskan 
+dan dipertanggung jawabkan prosesnya.
+Menggunakan model dari gated repository Hugging F ace tanpa 
+melampirkan Hugging F ace access token yang masih aktif selama 
+proses penilaian dan memiliki izin akses baca terhadap model yang 
+digunakan, tanpa mencantumkan identitas serta versi model secara 
+jelas, atau dengan hasil yang tidak dapat diverifikasi dan direproduksi 
+oleh panitia. 
+T erlambat mengumpulkan berkas melewati batas waktu yang 
+ditentukan.
+Tidak hadir secara offline pada saat babak final.
+T erbukti melakukan tindak kecurangan dalam bentuk apapun, termasuk 
+kolusi antar tim.
+Memberikan informasi pendaftaran yang tidak benar atau palsu.
+Melakukan tindakan yang merugikan atau mencemarkan nama baik 
+peserta lain, dewan juri, atau penyelenggara.
+14
+
+--- Page 16 ---
+Link Pendaftaran
+Narahubung
+Line		: @schematics.its
+IG		: @schematics.its
+F acebook	: Schematics HMTC ITS-Surabaya
+T witter		: @schematics_its
+Dilil			: +62 821 8954 4467 
+(Whatsapp)
+Khalisya		: +62 812 8511 7780 
+(Whatsapp) / @lisaazpr (Line)
+Pisi Data Science : 
++62 858 7503 8096
+Contact Person
+
+================ PPT TM DatSci.pdf (10 pages) ================
+
+--- Page 1 ---
+TECHNICAL MEETINGTECHNICAL MEETINGDATA SCIENCEDATA SCIENCETECHNICAL MEETINGDATA SCIENCE
+
+--- Page 2 ---
+TECHNICAL MEETINGTECHNICAL MEETINGTECHNICAL MEETINGTECHNICAL MEETINGTECHNICAL MEETINGTECHNICAL MEETING
+1 Mekanisme penilaian penyisihan CabangLomba Data Mining Schematics 2026.
+2 Memberikan informasi teknis terkaitberkas-berkas pengumpulan.
+3 Menjawab pertanyaan sebelum babakPenyisihan dimulai
+
+--- Page 3 ---
+1
+Timeline
+MODULEMODULEMODULE
+
+--- Page 4 ---
+1 Babak Penyisihan: 15 - 25 Oktober 2026
+2 TM Finalist: 15 November 2026
+3 Babak Final: 22 November 2026 (Offline)
+Timeline
+
+--- Page 5 ---
+PERATURAN BABAKPERATURAN BABAK
+PENYISIHANPENYISIHAN  
+PERATURAN BABAK
+PENYISIHAN 
+Babak penyisihan menggunakan platform Kaggle Competition pada 15 - 25 Oktober 2026.
+Peserta akan diberikan dataset oleh panitia melalui platform Kaggle dan ditantang untuk membangun
+model prediktif dengan performa terbaik.
+Leaderboard Kaggle akan aktif selama periode penyisihan sebagai umpan balik performa model peserta.
+Setiap tim dapat melakukan submission prediksi pada platform Kaggle sebanyak maksimal 5 (lima) kali
+per hari.
+Peserta wajib menggunakan dataset resmi yang disediakan panitia.
+Penggunaan data tambahan dari luar tidak diperbolehkan.
+Notebook yang dikumpulkan wajib menggunakan seed/random state untuk memastikan reprodusibilitas
+hasil. Apabila terdapat perbedaan signifikan antara skor notebook dan skor Kaggle, tim dapat dikenakan
+sanksi diskualifikasi.
+Peserta diperbolehkan menggunakan tools, library, dan framework apapun. Penggunaan Al sebagai alat
+bantu diperbolehkan, namun seluruh analisis dipertanggungjawabkan oleh peserta.  Penggunaan
+AutoML penuh atau solusi yang tidak dapat dijelaskan prosesnya akan dikenakan sanksi diskualifikasi.
+Peserta diperbolehkan menggunakan model dari gated repository Hugging Face dengan syarat wajib
+melampirkan Hugging Face access token yang memiliki izin akses baca terhadap model yang digunakan
+dan tetap valid selama seluruh proses penilaian. Token tersebut digunakan oleh panitia untuk
+melakukan verifikasi dan reproduksi hasil. Peserta wajib memastikan token tidak dicabut, kedaluwarsa,
+atau kehilangan izin akses sebelum proses penilaian selesai. Peserta yang tidak bersedia melampirkan
+token tidak diperbolehkan menggunakan model dari gated repository.
+5 (lima) tim dengan nilai tertinggi akan lolos ke babak final.
+
+--- Page 6 ---
+1
+Penilaian
+MODULEMODULEMODULE
+
+--- Page 7 ---
+Penilaian Kaggle:
+Public Score 30% 
+Private Score 70%
+Penilaian Laporan:
+EDA 5%
+Preprocessing 20%
+Modeling 25%
+Evaluasi dan Validasi 30%
+Kualitas Penulisan dan Struktur
+Laporan 10%
+PENILAIANPENILAIAN
+  BABAK PENYISIHANBABAK PENYISIHAN
+PENILAIAN
+ BABAK PENYISIHAN
+Nilai Akhir = 0,35 × Skor Prediksi + 0,65 × Skor Laporan
+
+--- Page 8 ---
+Notebook (.ipynb) dengan  format penamaan: DatSci_NamaTim_Notebook.ipynb
+Laporan Analisis (.pdf) dengan format penamaan: DatSci_NamaTim_Laporan.pdf
+File prediksi (.csv) dengan format penamaan: submission.csv
+File pendukung opsional (model, dll.) dikompres satu file .zip dengan format
+penamaan: DatSci_NamaTim_Pendukung.zip
+BERKAS YANGBERKAS YANG  DIKUMPULKANDIKUMPULKANBERKAS YANG DIKUMPULKAN
+
+--- Page 9 ---
+PENDATAAN EMAIL KAGGLEPENDATAAN EMAIL KAGGLEPENDATAAN EMAIL KAGGLE
+its.id/m/Recap_Email
+
+--- Page 10 ---
+https://its.id/m/QnATMDatSci

@@ -1,0 +1,114 @@
+# ==============================================================================
+# .gitignore - Schematics NPC 2026 Data Science (Schematic_ITS)
+# Optimal untuk Proyek Python / Data Science / Audio ML pada Windows & GitHub
+# ==============================================================================
+
+# --- Python & Bytecode Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+bin/
+include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# --- Jupyter Notebook Checkpoints & Cache ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*-checkpoint.ipynb
+
+# --- Keamanan & Konfigurasi Lingkungan (Secrets) ---
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+secrets/
+credentials.json
+
+# --- Cache & File Sistem Windows ---
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# --- Editor & IDE Lokal ---
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# --- Dataset Audio Berukuran Besar (~5 GB - Jangan Diunggah ke GitHub) ---
+# Format audio klip kompetisi Kaggle (Total 2640 file audio)
+*.flac
+*.wav
+*.mp3
+kaggle/train/audio/
+kaggle/test/audio/
+test/audio/
+train/audio/
+
+# Catatan: File metadata tabular (kaggle/train/metadata.csv & sample_submission.csv)
+# tetap diizinkan agar struktur schema data tetap dapat dibaca oleh tim.
+!kaggle/train/metadata.csv
+!kaggle/sample_submission.csv
+
+# --- Artefak Biner Komputasi / Cache Fitur NumPy & Model ---
+# File biner hasil ekstraksi fitur yang dapat diregenerasi
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# --- Arsip ZIP Cadangan / Berkas Submission Duplikat Besar ---
+# Berkas arsip zip pendukung (> 1 MB) disarankan tidak dimasukkan ke riwayat git
+*.zip
+
+# --- Panduan & Materi Lomba PDF Berukuran Besar (> 10-20 MB) ---
+# Opsional: Uncomment jika ingin mengecualikan materi PDF panduan resmi dari Git
+# NPC Guidebook - Data Science REVISED.pdf
+# PPT TM DatSci.pdf

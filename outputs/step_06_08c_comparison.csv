@@ -1,0 +1,5 @@
+Arsitektur,Macro_F1,F1_Bondol,F1_Cendra,F1_Kutilang,Worst_SG,Median_SG
+v2_current (LR_C1 Baseline),0.8508,0.9581,0.6552,0.9391,0.0,0.9756
+C1 (LGBM on v2),0.8766,0.9588,0.7308,0.9402,0.375,0.9655
+C3 (0.5*LGBM + 0.5*SVC on v2),0.8646,0.9584,0.6968,0.9385,0.3125,0.9756
+D1_DualSpace_v3 (Ens on v3_512),0.8907,0.9636,0.7586,0.9499,0.4268,0.9851

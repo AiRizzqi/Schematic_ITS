@@ -1,0 +1,217 @@
+cand,unk,q,share,f1
+D1 (champion),Bondol Jawa,0.05,0.1,0.7157102343602825
+D1 (champion),Bondol Jawa,0.05,0.2,0.6977189959432138
+D1 (champion),Bondol Jawa,0.05,0.3,0.6880634778661051
+D1 (champion),Bondol Jawa,0.1,0.1,0.7219658209166525
+D1 (champion),Bondol Jawa,0.1,0.2,0.75338197419266
+D1 (champion),Bondol Jawa,0.1,0.3,0.755149650116869
+D1 (champion),Bondol Jawa,0.15,0.1,0.6964043961994782
+D1 (champion),Bondol Jawa,0.15,0.2,0.7421878005835819
+D1 (champion),Bondol Jawa,0.15,0.3,0.7551255532753087
+D1 (champion),Bondol Jawa,0.2,0.1,0.6695841267838296
+D1 (champion),Bondol Jawa,0.2,0.2,0.7166370601218927
+D1 (champion),Bondol Jawa,0.2,0.3,0.7381343285821905
+D1 (champion),Bondol Jawa,0.25,0.1,0.6357565009049831
+D1 (champion),Bondol Jawa,0.25,0.2,0.6885359636978204
+D1 (champion),Bondol Jawa,0.25,0.3,0.717411367588046
+D1 (champion),Bondol Jawa,0.3,0.1,0.6060613010777304
+D1 (champion),Bondol Jawa,0.3,0.2,0.6589972499175037
+D1 (champion),Bondol Jawa,0.3,0.3,0.6950786002641713
+D1 (champion),Cendrawasih,0.05,0.1,0.8001910218046352
+D1 (champion),Cendrawasih,0.05,0.2,0.8097989187595992
+D1 (champion),Cendrawasih,0.05,0.3,0.7934173807161399
+D1 (champion),Cendrawasih,0.1,0.1,0.7909660154881424
+D1 (champion),Cendrawasih,0.1,0.2,0.822430647528118
+D1 (champion),Cendrawasih,0.1,0.3,0.8243000355650594
+D1 (champion),Cendrawasih,0.15,0.1,0.7764077212847047
+D1 (champion),Cendrawasih,0.15,0.2,0.823965801169785
+D1 (champion),Cendrawasih,0.15,0.3,0.8402382416700241
+D1 (champion),Cendrawasih,0.2,0.1,0.7464862881829956
+D1 (champion),Cendrawasih,0.2,0.2,0.801143956713973
+D1 (champion),Cendrawasih,0.2,0.3,0.8276009003019112
+D1 (champion),Cendrawasih,0.25,0.1,0.7142877524128681
+D1 (champion),Cendrawasih,0.25,0.2,0.7747199177455876
+D1 (champion),Cendrawasih,0.25,0.3,0.806493510100105
+D1 (champion),Cendrawasih,0.3,0.1,0.678518763709577
+D1 (champion),Cendrawasih,0.3,0.2,0.7400170825421671
+D1 (champion),Cendrawasih,0.3,0.3,0.7744481009873292
+D1 (champion),Kutilang,0.05,0.1,0.6335647755416604
+D1 (champion),Kutilang,0.05,0.2,0.6369002955209851
+D1 (champion),Kutilang,0.05,0.3,0.6044871404811164
+D1 (champion),Kutilang,0.1,0.1,0.656908687142427
+D1 (champion),Kutilang,0.1,0.2,0.6953452025006795
+D1 (champion),Kutilang,0.1,0.3,0.6930703226647377
+D1 (champion),Kutilang,0.15,0.1,0.6443740362248932
+D1 (champion),Kutilang,0.15,0.2,0.6973714159250867
+D1 (champion),Kutilang,0.15,0.3,0.7057852250347043
+D1 (champion),Kutilang,0.2,0.1,0.6137917082765544
+D1 (champion),Kutilang,0.2,0.2,0.6734999805475398
+D1 (champion),Kutilang,0.2,0.3,0.6950927773116723
+D1 (champion),Kutilang,0.25,0.1,0.5890885266808715
+D1 (champion),Kutilang,0.25,0.2,0.6519774619902989
+D1 (champion),Kutilang,0.25,0.3,0.67921631929608
+D1 (champion),Kutilang,0.3,0.1,0.548902858508986
+D1 (champion),Kutilang,0.3,0.2,0.6136394268966093
+D1 (champion),Kutilang,0.3,0.3,0.6456954001537641
+K1 (+Mahalanobis LW),Bondol Jawa,0.05,0.1,0.67798363374146
+K1 (+Mahalanobis LW),Bondol Jawa,0.05,0.2,0.7047572456276335
+K1 (+Mahalanobis LW),Bondol Jawa,0.05,0.3,0.6832517062233086
+K1 (+Mahalanobis LW),Bondol Jawa,0.1,0.1,0.7024941849319969
+K1 (+Mahalanobis LW),Bondol Jawa,0.1,0.2,0.7433025983948894
+K1 (+Mahalanobis LW),Bondol Jawa,0.1,0.3,0.7493782350746936
+K1 (+Mahalanobis LW),Bondol Jawa,0.15,0.1,0.6879131635234659
+K1 (+Mahalanobis LW),Bondol Jawa,0.15,0.2,0.7329091777507813
+K1 (+Mahalanobis LW),Bondol Jawa,0.15,0.3,0.7480178181383449
+K1 (+Mahalanobis LW),Bondol Jawa,0.2,0.1,0.6535330148895612
+K1 (+Mahalanobis LW),Bondol Jawa,0.2,0.2,0.7090598038287915
+K1 (+Mahalanobis LW),Bondol Jawa,0.2,0.3,0.732186393569072
+K1 (+Mahalanobis LW),Bondol Jawa,0.25,0.1,0.6057061516851269
+K1 (+Mahalanobis LW),Bondol Jawa,0.25,0.2,0.6646300648422522
+K1 (+Mahalanobis LW),Bondol Jawa,0.25,0.3,0.693719779356312
+K1 (+Mahalanobis LW),Bondol Jawa,0.3,0.1,0.5699418426691154
+K1 (+Mahalanobis LW),Bondol Jawa,0.3,0.2,0.6314921169793036
+K1 (+Mahalanobis LW),Bondol Jawa,0.3,0.3,0.6634615421299714
+K1 (+Mahalanobis LW),Cendrawasih,0.05,0.1,0.753524891487079
+K1 (+Mahalanobis LW),Cendrawasih,0.05,0.2,0.7506336859893588
+K1 (+Mahalanobis LW),Cendrawasih,0.05,0.3,0.7378356092399029
+K1 (+Mahalanobis LW),Cendrawasih,0.1,0.1,0.7433136972550572
+K1 (+Mahalanobis LW),Cendrawasih,0.1,0.2,0.7614791304701702
+K1 (+Mahalanobis LW),Cendrawasih,0.1,0.3,0.7569504835719494
+K1 (+Mahalanobis LW),Cendrawasih,0.15,0.1,0.7352812506717669
+K1 (+Mahalanobis LW),Cendrawasih,0.15,0.2,0.7715949404695746
+K1 (+Mahalanobis LW),Cendrawasih,0.15,0.3,0.7784758281634042
+K1 (+Mahalanobis LW),Cendrawasih,0.2,0.1,0.7411444786054323
+K1 (+Mahalanobis LW),Cendrawasih,0.2,0.2,0.7878685596615451
+K1 (+Mahalanobis LW),Cendrawasih,0.2,0.3,0.8092133433933307
+K1 (+Mahalanobis LW),Cendrawasih,0.25,0.1,0.7114380666937666
+K1 (+Mahalanobis LW),Cendrawasih,0.25,0.2,0.763910957464189
+K1 (+Mahalanobis LW),Cendrawasih,0.25,0.3,0.7914933917523217
+K1 (+Mahalanobis LW),Cendrawasih,0.3,0.1,0.680905308060045
+K1 (+Mahalanobis LW),Cendrawasih,0.3,0.2,0.739167331951494
+K1 (+Mahalanobis LW),Cendrawasih,0.3,0.3,0.7729020222470483
+K1 (+Mahalanobis LW),Kutilang,0.05,0.1,0.6289191082036191
+K1 (+Mahalanobis LW),Kutilang,0.05,0.2,0.6426930045516815
+K1 (+Mahalanobis LW),Kutilang,0.05,0.3,0.6183196588112306
+K1 (+Mahalanobis LW),Kutilang,0.1,0.1,0.6491000654201113
+K1 (+Mahalanobis LW),Kutilang,0.1,0.2,0.6851000703854154
+K1 (+Mahalanobis LW),Kutilang,0.1,0.3,0.6713648063521936
+K1 (+Mahalanobis LW),Kutilang,0.15,0.1,0.6275651650821962
+K1 (+Mahalanobis LW),Kutilang,0.15,0.2,0.6750657257506573
+K1 (+Mahalanobis LW),Kutilang,0.15,0.3,0.6730281326898947
+K1 (+Mahalanobis LW),Kutilang,0.2,0.1,0.5807607372025333
+K1 (+Mahalanobis LW),Kutilang,0.2,0.2,0.6394595912713738
+K1 (+Mahalanobis LW),Kutilang,0.2,0.3,0.6476995640107303
+K1 (+Mahalanobis LW),Kutilang,0.25,0.1,0.5420786506906662
+K1 (+Mahalanobis LW),Kutilang,0.25,0.2,0.6030741477796161
+K1 (+Mahalanobis LW),Kutilang,0.25,0.3,0.6220225580592919
+K1 (+Mahalanobis LW),Kutilang,0.3,0.1,0.5117417046089944
+K1 (+Mahalanobis LW),Kutilang,0.3,0.2,0.5742562045241285
+K1 (+Mahalanobis LW),Kutilang,0.3,0.3,0.598828489433746
+K2 (ambang seimbang-kelas),Bondol Jawa,0.05,0.1,0.6423856922740195
+K2 (ambang seimbang-kelas),Bondol Jawa,0.05,0.2,0.593616662916678
+K2 (ambang seimbang-kelas),Bondol Jawa,0.05,0.3,0.5608597809310711
+K2 (ambang seimbang-kelas),Bondol Jawa,0.1,0.1,0.689586295310331
+K2 (ambang seimbang-kelas),Bondol Jawa,0.1,0.2,0.6565538624822919
+K2 (ambang seimbang-kelas),Bondol Jawa,0.1,0.3,0.6213779869959551
+K2 (ambang seimbang-kelas),Bondol Jawa,0.15,0.1,0.7161604399843804
+K2 (ambang seimbang-kelas),Bondol Jawa,0.15,0.2,0.7253022090065029
+K2 (ambang seimbang-kelas),Bondol Jawa,0.15,0.3,0.7216616541542916
+K2 (ambang seimbang-kelas),Bondol Jawa,0.2,0.1,0.7274672734898275
+K2 (ambang seimbang-kelas),Bondol Jawa,0.2,0.2,0.7532465335311755
+K2 (ambang seimbang-kelas),Bondol Jawa,0.2,0.3,0.7518921747063377
+K2 (ambang seimbang-kelas),Bondol Jawa,0.25,0.1,0.7194682298199285
+K2 (ambang seimbang-kelas),Bondol Jawa,0.25,0.2,0.7583169896184723
+K2 (ambang seimbang-kelas),Bondol Jawa,0.25,0.3,0.765550256028376
+K2 (ambang seimbang-kelas),Bondol Jawa,0.3,0.1,0.6935556243749278
+K2 (ambang seimbang-kelas),Bondol Jawa,0.3,0.2,0.7377086535985349
+K2 (ambang seimbang-kelas),Bondol Jawa,0.3,0.3,0.7525560181539926
+K2 (ambang seimbang-kelas),Cendrawasih,0.05,0.1,0.8024820578105881
+K2 (ambang seimbang-kelas),Cendrawasih,0.05,0.2,0.8108437145443447
+K2 (ambang seimbang-kelas),Cendrawasih,0.05,0.3,0.7918972795033125
+K2 (ambang seimbang-kelas),Cendrawasih,0.1,0.1,0.7904503061299595
+K2 (ambang seimbang-kelas),Cendrawasih,0.1,0.2,0.8178264908860111
+K2 (ambang seimbang-kelas),Cendrawasih,0.1,0.3,0.8150827576130149
+K2 (ambang seimbang-kelas),Cendrawasih,0.15,0.1,0.7813494716824779
+K2 (ambang seimbang-kelas),Cendrawasih,0.15,0.2,0.828238053562821
+K2 (ambang seimbang-kelas),Cendrawasih,0.15,0.3,0.8439492280856005
+K2 (ambang seimbang-kelas),Cendrawasih,0.2,0.1,0.747738609324719
+K2 (ambang seimbang-kelas),Cendrawasih,0.2,0.2,0.8014893981848497
+K2 (ambang seimbang-kelas),Cendrawasih,0.2,0.3,0.8269718006517836
+K2 (ambang seimbang-kelas),Cendrawasih,0.25,0.1,0.7155922498319544
+K2 (ambang seimbang-kelas),Cendrawasih,0.25,0.2,0.775964692456696
+K2 (ambang seimbang-kelas),Cendrawasih,0.25,0.3,0.8076318005985526
+K2 (ambang seimbang-kelas),Cendrawasih,0.3,0.1,0.678518763709577
+K2 (ambang seimbang-kelas),Cendrawasih,0.3,0.2,0.7400170825421671
+K2 (ambang seimbang-kelas),Cendrawasih,0.3,0.3,0.7744481009873292
+K2 (ambang seimbang-kelas),Kutilang,0.05,0.1,0.5441802622600882
+K2 (ambang seimbang-kelas),Kutilang,0.05,0.2,0.5279510327788067
+K2 (ambang seimbang-kelas),Kutilang,0.05,0.3,0.487203743700057
+K2 (ambang seimbang-kelas),Kutilang,0.1,0.1,0.5862604540023895
+K2 (ambang seimbang-kelas),Kutilang,0.1,0.2,0.573806884014543
+K2 (ambang seimbang-kelas),Kutilang,0.1,0.3,0.5361357085664635
+K2 (ambang seimbang-kelas),Kutilang,0.15,0.1,0.6241682487001475
+K2 (ambang seimbang-kelas),Kutilang,0.15,0.2,0.6152639191628458
+K2 (ambang seimbang-kelas),Kutilang,0.15,0.3,0.58293298615123
+K2 (ambang seimbang-kelas),Kutilang,0.2,0.1,0.6430321020559818
+K2 (ambang seimbang-kelas),Kutilang,0.2,0.2,0.6571200674801982
+K2 (ambang seimbang-kelas),Kutilang,0.2,0.3,0.6319444966506974
+K2 (ambang seimbang-kelas),Kutilang,0.25,0.1,0.6538643397479419
+K2 (ambang seimbang-kelas),Kutilang,0.25,0.2,0.6759604958512319
+K2 (ambang seimbang-kelas),Kutilang,0.25,0.3,0.6721029952893423
+K2 (ambang seimbang-kelas),Kutilang,0.3,0.1,0.6574690852937365
+K2 (ambang seimbang-kelas),Kutilang,0.3,0.2,0.6866114988960031
+K2 (ambang seimbang-kelas),Kutilang,0.3,0.3,0.6825509713618684
+K3 (K1+K2),Bondol Jawa,0.05,0.1,0.6238816788418432
+K3 (K1+K2),Bondol Jawa,0.05,0.2,0.6019323971798104
+K3 (K1+K2),Bondol Jawa,0.05,0.3,0.5768825448657715
+K3 (K1+K2),Bondol Jawa,0.1,0.1,0.6795491461907804
+K3 (K1+K2),Bondol Jawa,0.1,0.2,0.7010386705465109
+K3 (K1+K2),Bondol Jawa,0.1,0.3,0.6778373526913523
+K3 (K1+K2),Bondol Jawa,0.15,0.1,0.69339689106708
+K3 (K1+K2),Bondol Jawa,0.15,0.2,0.7291246836597688
+K3 (K1+K2),Bondol Jawa,0.15,0.3,0.731497407767625
+K3 (K1+K2),Bondol Jawa,0.2,0.1,0.6997469532017632
+K3 (K1+K2),Bondol Jawa,0.2,0.2,0.7432435714899643
+K3 (K1+K2),Bondol Jawa,0.2,0.3,0.7501413763254909
+K3 (K1+K2),Bondol Jawa,0.25,0.1,0.7047397779711085
+K3 (K1+K2),Bondol Jawa,0.25,0.2,0.7485073595259131
+K3 (K1+K2),Bondol Jawa,0.25,0.3,0.7604435322832771
+K3 (K1+K2),Bondol Jawa,0.3,0.1,0.6792673048825127
+K3 (K1+K2),Bondol Jawa,0.3,0.2,0.7262332067474695
+K3 (K1+K2),Bondol Jawa,0.3,0.3,0.7436594930907169
+K3 (K1+K2),Cendrawasih,0.05,0.1,0.7563819145746519
+K3 (K1+K2),Cendrawasih,0.05,0.2,0.752470620051037
+K3 (K1+K2),Cendrawasih,0.05,0.3,0.7392038629159025
+K3 (K1+K2),Cendrawasih,0.1,0.1,0.7467456265663338
+K3 (K1+K2),Cendrawasih,0.1,0.2,0.7641478618178317
+K3 (K1+K2),Cendrawasih,0.1,0.3,0.7591076588184794
+K3 (K1+K2),Cendrawasih,0.15,0.1,0.736561877512374
+K3 (K1+K2),Cendrawasih,0.15,0.2,0.7718139992937668
+K3 (K1+K2),Cendrawasih,0.15,0.3,0.776852833964412
+K3 (K1+K2),Cendrawasih,0.2,0.1,0.7433592243128876
+K3 (K1+K2),Cendrawasih,0.2,0.2,0.7876955399921527
+K3 (K1+K2),Cendrawasih,0.2,0.3,0.8059156975577224
+K3 (K1+K2),Cendrawasih,0.25,0.1,0.7121273118670476
+K3 (K1+K2),Cendrawasih,0.25,0.2,0.7645381728652154
+K3 (K1+K2),Cendrawasih,0.25,0.3,0.792018337263825
+K3 (K1+K2),Cendrawasih,0.3,0.1,0.6814313582454279
+K3 (K1+K2),Cendrawasih,0.3,0.2,0.7396857224036864
+K3 (K1+K2),Cendrawasih,0.3,0.3,0.7733942300842079
+K3 (K1+K2),Kutilang,0.05,0.1,0.5430170999686622
+K3 (K1+K2),Kutilang,0.05,0.2,0.5228018676494106
+K3 (K1+K2),Kutilang,0.05,0.3,0.48473968870580064
+K3 (K1+K2),Kutilang,0.1,0.1,0.5873167854234583
+K3 (K1+K2),Kutilang,0.1,0.2,0.5730122968775593
+K3 (K1+K2),Kutilang,0.1,0.3,0.5448671288462253
+K3 (K1+K2),Kutilang,0.15,0.1,0.6302714927546559
+K3 (K1+K2),Kutilang,0.15,0.2,0.639757145291327
+K3 (K1+K2),Kutilang,0.15,0.3,0.613050003768078
+K3 (K1+K2),Kutilang,0.2,0.1,0.6515795382012792
+K3 (K1+K2),Kutilang,0.2,0.2,0.6760334200211667
+K3 (K1+K2),Kutilang,0.2,0.3,0.651558994852538
+K3 (K1+K2),Kutilang,0.25,0.1,0.6585675017747152
+K3 (K1+K2),Kutilang,0.25,0.2,0.6923531925500761
+K3 (K1+K2),Kutilang,0.25,0.3,0.6747796494237015
+K3 (K1+K2),Kutilang,0.3,0.1,0.6467735119801049
+K3 (K1+K2),Kutilang,0.3,0.2,0.6894208256968208
+K3 (K1+K2),Kutilang,0.3,0.3,0.682508766455444

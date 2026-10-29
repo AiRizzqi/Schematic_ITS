@@ -1,0 +1,12 @@
+# Step 08b: Hasil Eksperimen Tahap 2 — Decoupled Open-Set Architecture (D1 & D2)
+- Acuan preregistrasi: `logs/step_08b_prereg_stage2.md` (fitur `v2` 384 dim, 4-fold `source_group` terkunci, `SEED=42`).
+- Perbandingan Metrik (Closed-Set Macro-F1 | Worst SG | AUROC Mean | AUROC Min | Best q* | Mean Sim-F1 @ q*):
+  - `C1 (LGBM)` (LB 0.67251): **0.8766** | **0.3750** | 0.8690 | 0.8370 | q*=0.10 | 0.7154 (0.6976 / 0.7241 / 0.7244)
+  - `C3 (Fusi 0.5*C1+0.5*C2)`: 0.8646 | 0.3125 | 0.9067 | 0.8878 | q*=0.10 | 0.7412 (0.7213 / 0.7494 / 0.7528)
+  - **`D1 (Decoupled: LGBM Label + 0.5*(maxLGBM+maxSVC))`**: **0.8766** | **0.3750** | **0.9077** (+0.0387 vs C1) | **0.8938** (+0.0568 vs C1) | q*=0.10 | **0.7434** (+0.0280 vs C1; share 10/20/30%: 0.7241 / 0.7522 / 0.7539)
+  - `D2 (Decoupled: LGBM Label + ECDF(maxLGBM, maxSVC))`: **0.8766** | **0.3750** | 0.8998 | **0.8944** | q*=0.10 | 0.7405 (0.7213 / 0.7481 / 0.7521)
+- Evaluasi Kriteria Penerimaan Bab 3 `logs/step_08b_prereg_stage2.md`:
+  - **`D1` LULUS SEMUA SYARAT** dan menjadi model terbaik di seluruh metrik (Closed-Set Macro-F1 = 0.8766, Worst SG = 0.3750, Open-Set AUROC Mean = 0.9077, AUROC Min = 0.8938, Mean Sim-F1 = 0.7434).
+- Analisis Perubahan Prediksi Test Set (`D1` vs `C1` pada `q*=0.10`, `tau_D1=0.9089`):
+  - Distribusi `D1`: `Unknown=350`, `Bondol Jawa=228`, `Kutilang=184`, `Cendrawasih=52` (total 814).
+  - Sebanyak 46 klip yang di `C1` ditolak sebagai `Unknown` karena `tau_C1=0.9946` terlalu ekstrem berhasil diselamatkan oleh `SVC_RBF` menjadi spesies dikenal (13 Bondol, 15 Cendrawasih, 18 Kutilang), sementara 99 klip yang berada jauh di luar dukungan kernel RBF `SVC` ditolak sebagai `Unknown`.

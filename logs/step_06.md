@@ -1,0 +1,16 @@
+# Step 06: Eksperimen 1 — Perbandingan Classifier & Kalibrasi Unknown (Preregistered)
+- Acuan preregistrasi: `logs/step_06_07_prereg.md` (fitur `v2_current` 384 dim, 4-fold `source_group` terkunci, `SEED=42`).
+- Hasil Closed-Set OOF (Macro-F1 Pooled | F1 Bondol/Cendra/Kutilang | Worst SG All15 / n>=16 | Median SG):
+  - `v2_current (LR_C1)`: 0.8508 (Kaggle: 0.8484) | 0.9581 / 0.6552 / 0.9391 | 0.0000 / 0.3125 | 0.9756
+  - `C1 (LGBM)`: **0.8766** (+0.0258 vs lokal, +0.0282 vs Kaggle) | 0.9588 / **0.7308** / 0.9402 | **0.3750 / 0.3750** | 0.9655
+  - `C2 (SVC_RBF_C3)`: 0.8450 (-0.0058) | 0.9566 / 0.6415 / 0.9369 | 0.3125 / 0.3125 | 0.9756
+  - `C3 (Fusi 0.5*C1+0.5*C2)`: 0.8646 (+0.0138 vs lokal, +0.0162 vs Kaggle) | 0.9584 / 0.6968 / 0.9385 | 0.3125 / 0.3125 | 0.9756
+- Hasil Open-Set Simulasi LOSO Retrained (AUROC Mean | AUROC Min | Best q* Grid {0.05..0.30} | Mean Sim-F1 @ q*):
+  - `v2_current (LR_C1)`: 0.8462 | 0.8388 | q*=0.15 (tau=0.9867) | 0.6801 (share 10/20/30%: 0.6604 / 0.6872 / 0.6928)
+  - `C1 (LGBM)`: 0.8690 (+0.0228) | 0.8370 | q*=0.10 (tau=0.9946) | 0.7154 (0.6976 / 0.7241 / 0.7244)
+  - `C2 (SVC_RBF_C3)`: 0.8855 (+0.0393) | 0.8666 | - | -
+  - `C3 (Fusi 0.5*C1+0.5*C2)`: **0.9067** (+0.0605) | **0.8878** | q*=0.10 (tau=0.9076) | **0.7412** (0.7213 / 0.7494 / 0.7528)
+- Evaluasi Kriteria Keputusan (Bab 4 Prereg: Macro-F1 naik >=0.02, Worst SG tidak turun, AUROC tidak turun):
+  - **HANYA `C1 (LGBM)` yang LULUS ketiga syarat sekaligus** (Macro-F1 +0.0258/+0.0282 >= 0.02, Worst SG naik 0.000->0.3750, AUROC Mean naik 0.8462->0.8690).
+  - `C2` gagal syarat (a); `C3` unggul jauh di AUROC (0.9067) tetapi kenaikan Macro-F1 closed-set (+0.0138/+0.0162) sedikit di bawah ambang >= 0.02.
+- Distribusi Test (`C1` @ q*=0.10, Full-Fit): Unknown=297, Bondol=235, Kutilang=206, Cendrawasih=76 (total 814).

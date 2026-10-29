@@ -1,0 +1,19 @@
+# BAGIAN I: PENDAHULUAN
+
+Pemantauan keanekaragaman hayati secara otomatis menggunakan perangkat perekam suara pasif di kawasan konservasi hutan menghadapi tantangan pengenalan lingkungan terbuka (*open-set recognition*) [1]. Di alam bebas, alat perekam tidak hanya menangkap suara burung target yang dipelajari model, melainkan juga suara spesies hewan lain, derau angin, hujan, serta aktivitas manusia. Oleh sebab itu, sistem klasifikasi cerdas dituntut mengenali spesies yang dikenal sekaligus memiliki mekanisme penolakan untuk menandai sinyal asing sebagai kelas *Unknown*.
+
+Dalam kompetisi Schematics NPC Data Science 2026, peserta diberikan himpunan data latih sebanyak 1.826 rekaman audio (`.flac`) yang seluruhnya berasal dari tiga spesies burung dikenal, yakni $Y_{\text{known}} = \{\text{Bondol Jawa}, \text{Cendrawasih}, \text{Kutilang}\}$. Sebaliknya, pada himpunan data uji sebanyak 814 rekaman audio, model harus mengklasifikasikan rekaman ke dalam empat kemungkinan label, yaitu $Y_{\text{test}} = \{\text{Bondol Jawa}, \text{Cendrawasih}, \text{Kutilang}, \text{Unknown}\}$. Kinerja model dievaluasi menggunakan metrik **Macro-F1 4-kelas** yang memberikan bobot seimbang (masing-masing 25%) bagi ketiga spesies dikenal dan kelas *Unknown*.
+
+Berdasarkan eksplorasi awal terhadap data kompetisi, kami mengidentifikasi tiga tantangan mendasar yang harus diselesaikan secara berurutan:
+1. **Homogenitas Kelompok Sumber Rekaman (*Source Group*):** Seluruh 15 kelompok sumber rekaman di data latih bersifat murni memuat satu spesies tunggal (0 kelompok campuran). Apabila validasi silang dilakukan dengan pembagian acak biasa (*Stratified K-Fold*), potongan rekaman dari sesi atau lokasi yang sama akan bocor antara himpunan latih dan validasi (*background noise leakage*). Model berisiko menghafal akustik mikrofon daripada suara kicauan burung, sehingga evaluasi model wajib dipisahkan secara ketat lintas kelompok sumber.
+2. **Ketimpangan Kelas yang Tajam:** Komposisi data latih sangat tidak seimbang: Bondol Jawa mendominasi dengan 1.124 klip (61,56%) dan Kutilang memuat 619 klip (33,90%), sedangkan Cendrawasih hanya memiliki 83 klip (4,55%) yang berasal dari 4 kelompok sumber saja.
+3. **Ketiadaan Contoh Kelas Unknown pada Data Latih:** Karena tidak ada satu pun contoh kelas *Unknown* di data latih, formulasi penolakan dan kalibrasi ambang batas keyakinan ($\tau$) harus dirancang murni melalui simulasi yang tidak memanfaatkan data uji.
+
+Untuk menjawab ketiga tantangan tersebut, kami membangun alur pemodelan terintegrasi: pertama, kami merancang skema validasi deterministik 4-lipatan kelompok (*4-Fold Group-Balanced Split*) berbasis pemisahan `source_group` tanpa kebocoran; kedua, kami mengekstraksi 384 fitur audio menggunakan pustaka *librosa* [2] berbasis normalisasi Per-Channel Energy Normalization (PCEN) [3] pada laju sampel 22.050 Hz yang menggabungkan 320 statistik waktu dan 64 spektrum kejadian (*event spectrum*) pada 15% kerangka waktu berenergi 1–9 kHz tertinggi; ketiga, kami menerapkan arsitektur terdekoplasi **D1_Consensus** yang menyerahkan pemilihan label spesies dikenal kepada LightGBM [4], sedangkan perhitungan skor keyakinan penolakan open-set dihitung dari probabilitas konsensus bersama RBF-SVC [5]; serta keempat, kami mengkalibrasi ambang batas penolakan open-set ($\tau = 0,9076$) melalui simulasi *Leave-One-Species-Out* (LOSO). Pendekatan ini menghasilkan Macro-F1 OOF tertutup sebesar 0,8766 dan meraih skor Public Leaderboard sebesar 0,68053.
+
+Kecerdasan buatan digunakan sebagai alat bantu penulisan naskah dan eksplorasi kode; seluruh metodologi, analisis data, dan kesimpulan ilmiah dipertanggungjawabkan sepenuhnya oleh tim peneliti.
+
+---
+
+### Daftar Pemeriksaan [PERIKSA]
+- `[PERIKSA: Komposisi Kelas Test Set]` Proporsi sebenarnya dari ketiga kelas dikenal dan kelas Unknown pada 814 rekaman uji tidak dipublikasikan oleh panitia; penilaian akhir sepenuhnya ditentukan pada Private Leaderboard.
