@@ -71,8 +71,7 @@ $RECYCLE.BIN/
 *.lnk
 
 # --- Editor & IDE Lokal ---
-.vscode/*
-!.vscode/settings.json
+.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -88,10 +87,9 @@ kaggle/test/audio/
 test/audio/
 train/audio/
 
-# Catatan: File metadata tabular (kaggle/train/metadata.csv & sample_submission.csv)
-# tetap diizinkan agar struktur schema data tetap dapat dibaca oleh tim.
+# Catatan: File metadata tabular (kaggle/train/metadata.csv) tetap diizinkan
+# agar struktur schema data tetap dapat dibaca oleh tim.
 !kaggle/train/metadata.csv
-!kaggle/sample_submission.csv
 
 # --- Artefak Biner Komputasi / Cache Fitur NumPy & Model ---
 # File biner hasil ekstraksi fitur yang dapat diregenerasi
@@ -108,7 +106,22 @@ train/audio/
 # Berkas arsip zip pendukung (> 1 MB) disarankan tidak dimasukkan ke riwayat git
 *.zip
 
-# --- Panduan & Materi Lomba PDF Berukuran Besar (> 10-20 MB) ---
-# Opsional: Uncomment jika ingin mengecualikan materi PDF panduan resmi dari Git
-# NPC Guidebook - Data Science REVISED.pdf
-# PPT TM DatSci.pdf
+# --- Panduan & Materi Lomba PDF Berukuran Besar (~32 MB) ---
+NPC Guidebook - Data Science REVISED.pdf
+PPT TM DatSci.pdf
+outputs/official_rules_extracted.txt
+
+# --- Duplikat, Draft Placeholder, Backup & Catatan Internal ---
+DatSci_NamaTim_Laporan.pdf
+DatSci_NamaTim_Notebook.ipynb
+DatSci_NPC Masih Mikir_Laporan_FINAL.pdf
+siap_submit/
+output/
+outputs/DatSci_NPC Masih Mikir_Laporan_FINAL.pdf
+outputs/backup_*.ipynb
+laporan_revisi/DatSci_NamaTim_Laporan.pdf
+kaggle/sample_submission.csv
+AGENT_CONTEXT.md
+AGENT_PROMPTS.md
+logs/
+template/

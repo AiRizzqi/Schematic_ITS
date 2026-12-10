@@ -58,28 +58,24 @@ flowchart TD
 ```text
 Schematic_ITS/
 │
-├── .gitignore                             # Konfigurasi pengecualian file Git (audio, cache, environment)
+├── .gitignore                             # Konfigurasi pengecualian file Git (audio, cache, duplikat, environment)
 ├── .env.example                           # Contoh konfigurasi environment variables lokal
 ├── requirements.txt                       # Daftar dependensi pustaka Python
 ├── README.md                              # Dokumentasi resmi proyek
 │
-├── AGENT_CONTEXT.md                       # Spesifikasi aturan, metrik acuan, dan batasan eksperimen
-├── AGENT_PROMPTS.md                       # Log instruksi prompt pengembangan
-│
 ├── DatSci_NPC Masih Mikir_Notebook.ipynb  # Jupyter Notebook utama eksperimen lengkap
-├── DatSci_NPC Masih Mikir_Laporan.pdf     # Laporan akhir ilmiah tim
+├── DatSci_NPC Masih Mikir_Laporan.pdf     # Laporan akhir ilmiah tim (format IEEE)
 ├── submission.csv                         # Hasil prediksi final untuk data test
 ├── sample_submission.csv                  # Template format submission resmi
 │
 ├── kaggle/                                # Direktori data kompetisi
 │   ├── train/
 │   │   ├── metadata.csv                   # Metadata file_id, audio_path, label, source_group
-│   │   └── audio/                         # [Lokal] 1.826 file audio train (.flac) (~3.4 GB)
-│   ├── test/
-│   │   └── audio/                         # [Lokal] 814 file audio test (.flac) (~1.5 GB)
-│   └── sample_submission.csv
+│   │   └── audio/                         # [Lokal - di-ignore] 1.826 file audio train (.flac)
+│   └── test/
+│       └── audio/                         # [Lokal - di-ignore] 814 file audio test (.flac)
 │
-├── src/                                   # Modul kode sumber & skrip otomatisasi
+├── src/                                   # Modul kode sumber, eksperimen & generator visualisasi/PDF
 │   ├── run_stage3_experiments.py          # Pipeline eksperimen model
 │   ├── run_step06_07_calibration.py       # Kalibrasi probabilitas & validasi silang
 │   ├── eval_v3_clean_openset.py           # Evaluasi metrik open-set & ambang batas
@@ -87,16 +83,13 @@ Schematic_ITS/
 │   └── generate_pdf_report_revised.py     # Otomatisasi kompilasi laporan PDF
 │
 ├── report/
-│   └── images/                            # Gambar, grafik EDA, matriks konfusi, dan spektral
+│   └── images/                            # Grafik EDA, spektrogram PCEN, confusion matrix & kurva open-set
 │
-├── outputs/                               # Log evaluasi metrik, ringkasan per sumber, dan file prediksi
-├── logs/                                  # Catatan riwayat tahapan eksperimen (step_00 s.d. step_08)
-├── laporan_revisi/                        # Naskah laporan ilmiah per bab dalam format Markdown
-├── template/                              # Template dokumen laporan (Docx, LaTeX IEEE, Typst)
-└── siap_submit/                           # Arsip berkas submission final
+├── outputs/                               # Hasil evaluasi metrik (CSV), split fold & ringkasan eksperimen
+└── laporan_revisi/                        # Naskah laporan ilmiah per bab dalam format Markdown
 ```
 
-> **Catatan**: Direktori `kaggle/**/audio/` berisi file audio berukuran total ~5 GB dan dikecualikan dari Git melalui `.gitignore`. Untuk menjalankan ulang ekstraksi fitur, letakkan file audio kompetisi pada folder tersebut.
+> **Catatan**: File audio mentah (`kaggle/**/audio/`, total ~5 GB), cache fitur NumPy (`*.npy`), arsip `.zip`, dan berkas panduan panitia berukuran besar dikecualikan dari Git melalui `.gitignore`. Untuk menjalankan ulang ekstraksi fitur dari awal, letakkan dataset audio kompetisi Kaggle pada folder `kaggle/train/audio/` dan `kaggle/test/audio/`.
 
 ---
 
@@ -143,7 +136,7 @@ pip install reportlab pypdf python-docx seaborn scipy
    ```bash
    jupyter lab
    ```
-2. Buka notebook: `DatSci_NPC Masih Mikir_Notebook.ipynb` (atau `DatSci_NamaTim_Notebook.ipynb`).
+2. Buka notebook utama: [`DatSci_NPC Masih Mikir_Notebook.ipynb`](DatSci_NPC%20Masih%20Mikir_Notebook.ipynb).
 3. Jalankan sel secara berurutan mulai dari sel import, EDA, ekstraksi fitur PCEN, 4-fold CV, kalibrasi ambang open-set, hingga sel pembuatan file submission.
 
 ### B. Menjalankan Skrip Ekstraksi & Eksperimen Mandiri
@@ -172,20 +165,11 @@ python src/generate_report_figures.py
 
 ---
 
-## 🖥️ Panduan Menggunakan GitHub Desktop
+## 📄 Dokumentasi & Visualisasi Laporan
 
-Proyek ini telah dikonfigurasi agar dapat langsung dibuka menggunakan **GitHub Desktop**:
-
-1. Buka aplikasi **GitHub Desktop** pada Windows.
-2. Pilih menu **File** -> **Add Local Repository...** (atau tekan shortcut `Ctrl + O`).
-3. Klik tombol **Choose...** dan arahkan ke folder ini:
-   ```text
-   c:\Users\ACER\OneDrive\BahrurRizqi\Schematic_ITS
-   ```
-4. Klik **Add Repository**.
-5. GitHub Desktop akan mendeteksi seluruh perubahan dan file yang siap di-commit. File audio besar (`.flac`), cache `__pycache__`, dan file sementara otomatis diabaikan berkat file `.gitignore`.
-6. Tulis pesan ringkas pada kotak commit (misalnya: `feat: initial repository setup with docs and gitignore`) lalu klik **Commit to main**.
-7. Hubungkan ke GitHub akun Anda dengan menekan tombol **Publish repository** jika ingin mengunggah ke GitHub pribadi/tim.
+- **Laporan Lengkap (PDF)**: [`DatSci_NPC Masih Mikir_Laporan.pdf`](DatSci_NPC%20Masih%20Mikir_Laporan.pdf)
+- **Naskah Laporan (Markdown)**: Tersedia per bagian di folder [`laporan_revisi/`](laporan_revisi/laporan_gabungan.md) agar mudah dibaca langsung di GitHub.
+- **Grafik Analisis**: Tersedia di [`report/images/`](report/images/), mencakup distribusi data EDA, perbandingan spektrogram PCEN, ablasi model, *confusion matrix*, serta distribusi skor *open-set*.
 
 ---
 

@@ -1,9 +1,12 @@
 numpy
 pandas
+scipy
 scikit-learn
 librosa
 soundfile
 joblib
 tqdm
 lightgbm
+xgboost
 matplotlib
+seaborn
